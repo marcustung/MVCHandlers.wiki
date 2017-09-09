@@ -13,3 +13,6 @@ system.webServer -> handlers add
            verb="GET,HEAD,POST"
            type="RouteConstraintsSample.HttpHandlers.IndexB, HttpHandlerForMVC"/> 
 type is namespace + , + 組件名稱(ProjectName)
+
+4. run Project and browser key in http://localhost:59015/indexB/teste.jpg
+teste.jpg is the image id with CDN :)
